@@ -43,7 +43,7 @@ int main(){
     int vet[5]= {123, 456,564,865,346};
     int tamanho;
 
-    int *novo_vet= sublista_digito (vet, 5, 5, &tamanho);
+    int *novo_vet= sublista_digito (vet, 5, 6, &tamanho);
 
     for(int i =0; i<tamanho; i++){
         printf("%d\n", novo_vet[i]);
